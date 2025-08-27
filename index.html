@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap"
+    rel="stylesheet"
+  />
+  <title>GitHub Username Search</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>devfinder</h1>
+      <button class="theme-toggle">
+        <span>Dark</span>
+     
+      </button>
+    </header>
+
+    <form class="search-box">
+      <img class="icon" src="./search.png" alt="search" />
+      <input type="text" placeholder="Search GitHub username..." />
+      <button type="submit">Search</button>
+    </form>
+
+    <main id="profile" class="card">
+      <img id="avatar" class="avatar" alt="User avatar" />
+
+      <article class="info">
+        <header class="info-header">
+          <h2 id="name"></h2>
+          <p class="joined">Joined <span id="joined"></span></p>
+        </header>
+
+        <p class="username">@<span id="userName"></span></p>
+        <p id="bio" class="bio"></p>
+
+        <section class="stats">
+          <div><p>Repos</p><span id="publicRepos"></span></div>
+          <div><p>Followers</p><span id="followers"></span></div>
+          <div><p>Following</p><span id="following"></span></div>
+        </section>
+
+        <section class="links">
+          <p class="link">
+            <img src="./loc.png" alt="location" />
+            <span id="location"></span>
+          </p>
+          <p class="link">
+            <img src="./url.png" alt="GitHub link" />
+            <a id="githubLink" target="_blank">GitHub Profile</a>
+          </p>
+          <p class="link">
+            <img src="./twitter.png" alt="twitter" />
+            <a id="twitter" target="_blank"></a>
+          </p>
+        </section>
+      </article>
+    </main>
+  </div>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
